@@ -1,3 +1,3 @@
 Welcome to the lifebase-meter wiki!
 
-[[FeatureGrid]]
+  * [[FeatureGrid]] planning the configs
