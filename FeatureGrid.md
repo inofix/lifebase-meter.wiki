@@ -29,3 +29,6 @@
 | Cap. Soil Moisture   | 2 |  | 1 | 0 | 0-1 | 1 | 2 |
 | Relais:WateringValve | 2 |  | 0 | 0-1 | 0-1 | 2 | 2 |
 |        |  |  |  |  |  |  |  |
+| **Total**            |  |  |  |  |  |  |  |
+| _GPIO_ max.          |  |  |  |  |  |  |  |
+| _I^2C_ max.          |  |  |  |  |  |  |  |
