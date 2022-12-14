@@ -3,6 +3,7 @@
 | _Subject_            |  |  |  |  |  |  |  |
 | StatusLedRGB         |  |  |  |  |  |  |  |
 | UART                 |  |  |  |  |  |  |  |
+| Gauge                |  |  |  |  |  |  |  |
 | _Light_              |  |  |  |  |  |  |  |
 | TSL2561 / TSL2591    |  |  |  |  |  |  |  |
 | Relais:GrowLight     |  |  |  |  |  |  |  |
