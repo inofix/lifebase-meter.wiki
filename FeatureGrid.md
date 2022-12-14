@@ -23,9 +23,9 @@
 | Echo                 | 2 |  | 0 | 0 | 1 | 0 | 0 |
 | Pressure             |   |  |  |  |  |  |  |
 | Relais:Pump (s.a.)   | 1 |  | 0-1 | 1 | 1 | 0 | 0 |
-| Relais:Valve         | 1 |  |  |  |  |  |  |
+| Relais:Valve         | 2 |  | 0 | 0 | 0 | 1 | 2 |
 |        |  |  |  |  |  |  |  |
 | _Soil_               |  |  |  |  |  |  |  |
-| Cap. Soil Moisture   |  |  |  |  |  |  |  |
-| Relais:WateringValve |  |  |  |  |  |  |  |
+| Cap. Soil Moisture   | 2 |  | 1 | 0 | 0-1 | 1 | 2 |
+| Relais:WateringValve | 2 |  | 0 | 0-1 | 0-1 | 2 | 2 |
 |        |  |  |  |  |  |  |  |
